@@ -41,6 +41,8 @@ Each page was reviewed against the source data before publishing. Three issues w
 | Environment | Air quality standards; natural disasters by decade | Environment and Climate Change Canada; Canadian Disaster Database |
 | Society | Sense of belonging to Canada | StatCan Table 45-10-0077-01 |
 
+Raw files and links to every source are in [`data/`](data/README.md).
+
 Data was downloaded as CSV from Statistics Canada and the Quality of Life Hub, then cleaned and transformed in Power Query. Missing or suppressed values were kept as missing, never as zero. Indicators with different time periods (quarters, years, 3-year periods, decades) each keep their own time axis rather than being forced onto one.
 
 ## Data model
@@ -68,6 +70,7 @@ DAX measures with explanations are in [`dax-measures.md`](dax-measures.md).
 
 - `Quality_of_Life_Canada.pbix` — the Power BI report (open in Power BI Desktop)
 - `dax-measures.md` — DAX measures with explanations
+- `data/` — raw source files and links to every source
 - `screenshots/` — all 6 report pages
 
 ## Tools

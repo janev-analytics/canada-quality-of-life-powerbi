@@ -1,0 +1,11 @@
+﻿"REF_DATE","GEO","DGUID","Age group","Sex","Indicators","Characteristics","UOM","UOM_ID","SCALAR_FACTOR","SCALAR_ID","VECTOR","COORDINATE","VALUE","STATUS","SYMBOL","TERMINATED","DECIMALS"
+"2024","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived health, very good or excellent","Percent","Percent","239","units","0","v1600652150","1.1.1.1.4","52.0","","","","1"
+"2025","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived health, very good or excellent","Percent","Percent","239","units","0","v1600652150","1.1.1.1.4","53.0","","","","1"
+"2024","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived health, fair or poor","Percent","Percent","239","units","0","v1600652158","1.1.1.2.4","15.0","","","","1"
+"2025","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived health, fair or poor","Percent","Percent","239","units","0","v1600652158","1.1.1.2.4","14.2","","","","1"
+"2024","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived mental health, very good or excellent","Percent","Percent","239","units","0","v1600652166","1.1.1.3.4","53.7","","","","1"
+"2025","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived mental health, very good or excellent","Percent","Percent","239","units","0","v1600652166","1.1.1.3.4","54.2","","","","1"
+"2024","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived mental health, fair or poor","Percent","Percent","239","units","0","v1600652174","1.1.1.4.4","15.1","","","","1"
+"2025","Canada (excluding territories)","","Total, 18 years and over","Both sexes","Perceived mental health, fair or poor","Percent","Percent","239","units","0","v1600652174","1.1.1.4.4","15.1","","","","1"
+
+
